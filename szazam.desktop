@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Szazam
+Comment=Rozpoznawanie muzyki z systemu (Lewy Alt + S)
+Exec=/home/jimbo/Desktop/szazam/.venv/bin/python /home/jimbo/Desktop/szazam/app.py
+Path=/home/jimbo/Desktop/szazam
+Icon=/home/jimbo/Desktop/szazam/icon.svg
+Terminal=false
+Categories=AudioVideo;Audio;Utility;
+StartupNotify=false

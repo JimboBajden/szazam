@@ -1,0 +1,4 @@
+shazamio
+PyQt6
+python-xlib
+ytmusicapi
